@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            ProductHelper p1 = new ProductHelper(53464,"Producto peligroso",105m);
+            Console.WriteLine(p1.ObtenerEtiquetaProducto(p1.Code, p1.Description, p1.Price));
         }
     }
 }
