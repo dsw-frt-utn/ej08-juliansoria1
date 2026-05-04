@@ -44,7 +44,20 @@
             decimal totalMayorista = problema5.ObtenerImporteFinal(ventaMayorista);
 
             Console.WriteLine($"Total sin descuento: {totalMinorista:C}"); 
-            Console.WriteLine($"Total 10% descuento: {totalMayorista:C}"); 
+            Console.WriteLine($"Total 10% descuento: {totalMayorista:C}");
+            Console.WriteLine(" ");
+
+            //Problema 6
+            Console.WriteLine("Problema 6");
+
+            Problema6 p6 = new Problema6();
+            
+            string pruebaNormal = p6.NormalizarCodigoProducto(" ab 123 x ");
+            Console.WriteLine($"Prueba Normal: '{pruebaNormal}'"); 
+           
+            string pruebaNull = p6.NormalizarCodigoProducto(null);
+            Console.WriteLine($"Prueba Null: '{pruebaNull}'"); 
+
         }
     }
 }
